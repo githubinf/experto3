@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
-import ebookCover from "@assets/experto-en-plr-premium_1775908577646.png";
 import heroBg from "@assets/generated_images/abstract_gold_and_blue_luxury_background.png";
+
+const ebookCover = "https://ik.imagekit.io/ywyqvhnoc/fg-perspectiva/experto-en-plr-premium.png";
 
 export function Hero() {
   const scrollToPricing = () => {
